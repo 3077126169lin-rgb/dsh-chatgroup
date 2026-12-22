@@ -1,0 +1,39 @@
+{
+  "name": "dsh-chatgroup",
+  "version": "0.1.0",
+  "description": "Chat-group style cross-session experience library for DeepSeek Harness (minimal edition): rules + keyword index + standard write/delete tool + one index script. Zero personal data — users fill their own experience.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "memory",
+    "experience",
+    "lessons-learned",
+    "knowledge-base"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./template/*": "./template/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "template",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

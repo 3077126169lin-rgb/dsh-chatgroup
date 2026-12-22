@@ -1,0 +1,17 @@
+# dsh-chatgroup —— DSH bundle patch
+#
+# 只需要一个 experience 目录（聊天群目录）。目录首次启动时自动创建：
+# 从 template/ 复制通用规则书（不含任何个人数据），再建空库与“任务总结/”子目录。
+# 自己的经验由你（或你的 AI 读历史对话）自己写。
+#
+# 覆盖本行时注意：patch 会整段替换 config，必须重述所有键。
+- insert:
+    - id: dsh-chatgroup
+      name: dsh-chatgroup
+      config:
+        experienceDir: !!js dshHomePath('chatgroup')
+        summaryDirName: 任务总结
+        maxSummaryBytes: 10240
+        maxKeywords: 10
+        promptOrder: 60
+        autoCreate: true
